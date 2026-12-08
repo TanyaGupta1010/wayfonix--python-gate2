@@ -1,0 +1,56 @@
+==========================================================
+             E-COMMERCE SALES ANALYTICS REPORT
+==========================================================
+Records read: 25
+Valid records analyzed: 23
+Invalid/incomplete records: 2
+Duplicate transaction IDs: 1
+
+OVERALL STATISTICS
+----------------------------------------------------------
+Transactions analyzed : 23
+Units sold            : 66
+Total revenue         : Rs. 39,571.00
+Average order value   : Rs. 1,720.48
+Highest order value   : Rs. 5,499.00
+Lowest order value    : Rs. 360.00
+
+REVENUE BY CATEGORY
+----------------------------------------------------------
+Electronics        |  7 transactions | Rs. 15,791.00
+Home               |  5 transactions | Rs. 14,390.00
+Lifestyle          |  5 transactions | Rs. 6,135.00
+Stationery         |  5 transactions | Rs. 2,657.00
+Uncategorized      |  1 transactions | Rs. 598.00
+
+REVENUE BY REGION
+----------------------------------------------------------
+North              |  8 transactions | Rs. 16,284.00
+East               |  5 transactions | Rs. 13,892.00
+South              |  5 transactions | Rs. 5,739.00
+West               |  5 transactions | Rs. 3,656.00
+
+TOP 5 ORDERS BY REVENUE
+----------------------------------------------------------
+1. T1009 - Office Chair (1 units) - Rs. 5,499.00
+2. T1013 - Smart Watch (1 units) - Rs. 3,999.00
+3. T1020 - Bookshelf (1 units) - Rs. 3,499.00
+4. T1010 - Keyboard (2 units) - Rs. 2,598.00
+5. T1007 - Bluetooth Speaker (1 units) - Rs. 2,299.00
+
+DATA QUALITY CHECKS
+----------------------------------------------------------
+Duplicate IDs: T1007
+- Row 22: invalid value (quantity must be greater than zero).
+- Row 24: invalid value (unit_price cannot be negative).
+
+SAMPLE MULTI-CONDITION SEARCH
+----------------------------------------------------------
+Completed orders in North with revenue >= Rs. 1,000: 6
+- T1001: Wireless Mouse - Rs. 1,198.00
+- T1003: USB-C Hub - Rs. 1,499.00
+- T1007: Bluetooth Speaker - Rs. 2,299.00
+- T1009: Office Chair - Rs. 5,499.00
+- T1015: Coffee Mug - Rs. 1,494.00
+- T1007: Bluetooth Speaker - Rs. 2,299.00
+==========================================================
